@@ -1,6 +1,6 @@
 from rest_framework import serializers
 from .models import Product
-
+# api serialiers
 class Product_serial (serializers.ModelSerializer):
     category = serializers.ReadOnlyField(source='category.name')
     

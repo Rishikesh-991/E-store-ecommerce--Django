@@ -17,12 +17,12 @@ class Category (models.Model):
 class Product (models.Model):
     category = models.ForeignKey(Category, related_name='eateries', on_delete=models.CASCADE)
     
-    name = models.CharField(max_length=100, db_index=True)
+    name = models.CharField(max_length=110, db_index=True)
     
     price = models.DecimalField(decimal_places=0, max_digits=5)
     
     available = models.BooleanField(default=True)
-    description = models.TextField(max_length=20000,blank=True,default="product is good")
+    description = models.TextField(max_length=20003,blank=True,default="product is very good")
     
     
     created_at = models.DateTimeField(auto_now_add=True)
