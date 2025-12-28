@@ -19,7 +19,7 @@ class UserCreateView(generics.CreateAPIView):
     permission_classes = [permissions.AllowAny]
     serializer_class = UserSerializer
 
-
+#create api
 @api_view(["post"])
 def authrtoken(request):
     if request.method == "POST":

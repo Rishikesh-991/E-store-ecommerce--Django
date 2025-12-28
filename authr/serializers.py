@@ -8,7 +8,7 @@ from rest_framework.authtoken.models import Token
 UserModel = get_user_model()
 
 
-# profile serializers
+# profile serializers for api
 
 class UserSerializer(serializers.ModelSerializer):
     password = serializers.CharField(write_only=True)
