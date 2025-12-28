@@ -3,7 +3,7 @@
 
  ## TUTORIALS
 
-* TO CREATE AN ACCOUNT USE https://store-wa.herokuapp.com/api/register then with a post request containing the json data:
+* TO CREATE AN ACCOUNT USE https://store-wa.herotkuapp.com/api/register then with a post request containing the json data:
 --------------------
 
     {"username":"hartech","password":"Linktree2021","email":"hartech@gmail.com"}
@@ -11,10 +11,10 @@
 
 after registering it automatically create an authtoken.
 
-* TO LOGIN TO ACCOUNT USE https://store-wa.herokuapp.com/api/token then with a post request containing the json data:
+* TO LOGIN TO ACCOUNT USE https://store-wa.herotkuapp.com/api/token then with a post request containing the json data:
 --------------------
 
-    {"username":"jesse","password":"Apple29999"}
+    {"username":"jesse2","password":"Apple279999"}
 -------------------------------------
 
 * which generate this result:
